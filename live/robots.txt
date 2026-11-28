@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /api/
+Disallow: /brochures/
+Disallow: /enquire/
+Disallow: /set-password
+
+Sitemap: https://app.centuretech.in/sitemap.xml
