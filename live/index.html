@@ -11,6 +11,7 @@
   <!-- Neutral on purpose. applyBranding and applyHostBrand set the real title; a product
      name here would sit in the tab, and in View Source, on a white-labelled domain. -->
     <title>Sign in</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root { --ink:#172033; --muted:#68728a; --line:#e7eaf0; --paper:#fff; --canvas:#f7f8fc; --brand:#6457f5; --brand-dark:#483ccf; --soft:#f0efff; --success:#13795b; --danger:#c43d58; }
 
@@ -653,6 +654,67 @@
     .danger-zone{margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--line)}.btn-danger{width:auto;margin:0;background:#fff;border:1px solid #f0c2cc;color:var(--danger)}.btn-danger:hover{background:#fff5f7}.amount{font-variant-numeric:tabular-nums;white-space:nowrap}.status-pill{font-size:.72rem;font-weight:800;border-radius:999px;padding:.28rem .5rem;background:#e6fff5;color:var(--success);white-space:nowrap}.status-pill.due{background:#fff3d7;color:#8a6300}
     .avail{display:grid;gap:.55rem;margin-top:.9rem}.avail-row{display:flex;justify-content:space-between;align-items:center;gap:.7rem;font-size:.85rem}.pill{font-size:.7rem;font-weight:800;border-radius:999px;padding:.28rem .5rem;white-space:nowrap}.pill.full{background:#e6fff5;color:var(--success)}.pill.view{background:#fff3d7;color:#8a6300}.pill.soon{background:#f1f2f7;color:var(--muted)}
 @media(max-width:760px){.auth-page{grid-template-columns:1fr}.mobile-layout{grid-template-columns:1fr}.billing-layout,.market-layout{grid-template-columns:1fr}.plan-grid,.market-grid{grid-template-columns:1fr}.help-layout{grid-template-columns:1fr}.help-nav{position:static}.leads-table-wrap{display:none}.lead-cards{display:grid}.sidebar .nav{display:none}.mobile-tabs{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);z-index:50;padding:.45rem .2rem;padding-bottom:calc(.45rem + env(safe-area-inset-bottom))}.mobile-tabs button{flex:1;background:none;color:var(--muted);font-size:.62rem;font-weight:700;padding:.3rem 0}.mobile-tabs button b{display:block;font-size:1.15rem;font-weight:400;line-height:1.35}.mobile-tabs button.active{color:var(--brand)}.main{padding-bottom:5.5rem}.more-sheet{display:flex;position:fixed;inset:0;background:#17203366;z-index:60;align-items:flex-end}.more-panel{background:#fff;width:100%;border-radius:16px 16px 0 0;padding:1.1rem 1rem;padding-bottom:calc(1.1rem + env(safe-area-inset-bottom))}.more-panel h3{margin:0 0 .85rem}.more-grid{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}.more-grid button{background:#f7f8fc;border:1px solid var(--line);border-radius:10px;padding:.8rem;text-align:left;font-size:.84rem;font-weight:650;color:var(--ink)}.more-grid button span{display:block;color:var(--brand);font-size:1.1rem;margin-bottom:.2rem}.more-account{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:.9rem;padding-top:.85rem;border-top:1px solid var(--line)}.more-account strong{display:block;font-size:.88rem}.more-account small{display:block;color:var(--muted);font-size:.75rem}.more-account .btn{width:auto;flex:none}.phone{width:min(100%,290px)}.auth-copy{min-height:280px;padding:2rem}.auth-copy h1{font-size:2.45rem;margin:2.5rem 0 .8rem}.auth-copy p{font-size:.95rem}.auth-panel{padding:2rem 1.25rem 3rem}.app{grid-template-columns:1fr}.sidebar{padding:1rem;display:block}.sidebar .logo{margin:0 0 1rem}.workspace{display:block}.workspace-wrap{margin-bottom:.2rem}.nav{display:flex;gap:.3rem;overflow:auto}.nav-title{display:none}.nav button{width:auto;white-space:nowrap}.account{display:none}.main{padding:1.5rem 1rem}.topbar{align-items:flex-start}.topbar-brand{display:none}.topbar h1{font-size:1.6rem}.overview,.dashboard-grid,.capture-layout,.assistant-layout,.automation-layout,.builder-layout,.campaign-layout,.messages-layout,.report-grid{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.pipeline{grid-template-columns:repeat(2,1fr)}.lead-form,.capture-form,.preview-form{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}.invite-row{grid-template-columns:1fr}.invite-row .btn{width:100%}}
+  </style>
+  <style id="ct-theme">
+/* CentureTech theme for CentureLead AI — matches centuretech.in (Nov 2026).
+   SCOPED TO body.is-own-brand ONLY: leads.ncfeschools.com (white-label) is untouched.
+   Colours / fonts / surfaces only — no layout, ids or behaviour change. */
+body.is-own-brand {
+  --ink:#0B1026; --muted:#6b7493; --line:#e6e8f2; --canvas:#f6f7fc;
+  --brand:#7C3AED; --brand-dark:#5b21b6; --soft:#f4f1fe; --success:#0f8a5f;
+  --side-bg:#0B1026; --side-ink:#c9cfe8; --side-ink-2:#8891b8; --side-line:#ffffff17;
+  --ct-grad:linear-gradient(120deg,#2563EB 0%,#7C3AED 55%,#DB2777 100%);
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body.is-own-brand h1, body.is-own-brand h2, body.is-own-brand h3, body.is-own-brand h4,
+body.is-own-brand .logo, body.is-own-brand .kpi b, body.is-own-brand .plan-price {
+  font-family:'Plus Jakarta Sans', Inter, sans-serif; letter-spacing:-.03em;
+}
+/* Sign-in / sign-up: dark gradient panel like the centuretech.in hero */
+body.is-own-brand .auth-copy {
+  position:relative; overflow:hidden; background:#070b1f;
+  background-image:radial-gradient(700px 420px at 90% 0%,rgba(124,58,237,.6),transparent 65%),
+    radial-gradient(650px 420px at 0% 100%,rgba(37,99,235,.55),transparent 65%);
+}
+body.is-own-brand .auth-copy::before {
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 30%,transparent 75%); mask-image:radial-gradient(ellipse at 60% 40%,#000 30%,transparent 75%);
+}
+body.is-own-brand .auth-copy > * { position:relative; }
+body.is-own-brand .auth-copy h1 { color:#fff; font-weight:800; }
+body.is-own-brand .auth-copy p { color:#aeb6d6; }
+body.is-own-brand .trust { color:#9aa3c7; }
+body.is-own-brand .auth-copy .supplier-mark { color:#8891b8; }
+body.is-own-brand .eyebrow { color:#7C3AED; }
+/* Buttons & inputs */
+body.is-own-brand .btn { border-radius:12px; }
+body.is-own-brand .btn-primary { background:var(--ct-grad); color:#fff; box-shadow:0 10px 26px -10px rgba(124,58,237,.65); }
+body.is-own-brand .btn-primary:hover { background:var(--ct-grad); filter:brightness(1.06); }
+body.is-own-brand .btn-secondary { background:var(--soft); color:var(--brand-dark); }
+body.is-own-brand input:focus, body.is-own-brand select:focus, body.is-own-brand textarea:focus,
+body.is-own-brand #connAdsToken:focus { border-color:#7C3AED; box-shadow:0 0 0 4px rgba(124,58,237,.14); }
+body.is-own-brand a { color:#5b21b6; }
+/* Sidebar: deep navy with a soft glow, gradient active item */
+body.is-own-brand .sidebar {
+  background:var(--side-bg); color:var(--side-ink);
+  background-image:radial-gradient(420px 320px at 0% 0%,rgba(37,99,235,.22),transparent 70%),radial-gradient(420px 360px at 100% 100%,rgba(219,39,119,.14),transparent 70%);
+}
+body.is-own-brand .sidebar .logo-mark:not(.cts) { background:var(--ct-grad); color:#fff; }
+body.is-own-brand .workspace { border-color:#ffffff1f; background:#ffffff0d; }
+body.is-own-brand .workspace small, body.is-own-brand .account small { color:#9aa3c7; }
+body.is-own-brand .nav button:hover { background:#ffffff12; color:#fff; }
+body.is-own-brand .nav button.active { background:var(--ct-grad); color:#fff; box-shadow:0 8px 20px -10px rgba(124,58,237,.8); }
+body.is-own-brand .nav button span { color:#a5b4fc; }
+body.is-own-brand .nav button.active span { color:#fff; }
+body.is-own-brand .logout { color:#aeb6d6; }
+body.is-own-brand .sidebar .supplier-mark { color:#8891b8; }
+/* Surfaces */
+body.is-own-brand .kpi, body.is-own-brand .panel, body.is-own-brand .plan, body.is-own-brand .app-card { border-radius:16px; }
+body.is-own-brand .kpi { box-shadow:0 1px 0 rgba(11,16,38,.02); }
+body.is-own-brand .topbar-org { background:var(--soft); color:var(--brand-dark); }
+body.is-own-brand .mobile-tabs button.active { color:#7C3AED; }
   </style>
 </head>
 <body>
