@@ -7722,17 +7722,12 @@ $('payForm')?.addEventListener('submit',async event=>{
       /*
        * Which card a visitor meets first.
        *
-       * Signing in was the default for everyone, and "Create your organization"
-       * sat as a small footnote under "Forgot your password?" - so somebody
-       * arriving from the website met a password box for an account they had
-       * never made. First-time visitors now land on registration; anyone who has
-       * signed in on this device before still gets the sign-in card.
-       *
-       * ?signup=1 forces registration and ?signin=1 forces sign-in, so a link
-       * can always be explicit regardless of what the browser remembers.
+       * Everyone lands on sign-in. New visitors reach registration through the
+       * "New here?" link on the sign-in card, and every "Start free trial"
+       * button on the product and pricing pages links to ?signup=1, which
+       * opens registration directly.
        */
-      const returning = localStorage.getItem('centurelead-returning') === '1';
-      const wantsSignup = params.get('signup') || (!returning && !params.get('signin'));
+      const wantsSignup = params.get('signup') && !params.get('signin');
       if (wantsSignup) {
         $('signInForm').classList.add('hidden');
         $('setupForm').classList.remove('hidden');
